@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="S30B-MP2/S30B-MP2.vcxproj" Id="eb26789c-b91a-459e-a49f-1d5b2a786916" />
+</Solution>
