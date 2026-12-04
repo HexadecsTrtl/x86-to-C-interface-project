@@ -4,9 +4,10 @@ This project runs and compares the performance of a dot product kernel written i
 
 ## Short Analysis
 
-## Screenshots of Program Output
-
+## Screenshot of Program Output w/ Correctness Check
+![]
 
 ## Short Video Walkthrough
 
-## 
+## Group Member
+- Jasper Chua
