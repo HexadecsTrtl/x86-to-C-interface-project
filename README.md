@@ -33,7 +33,7 @@ Based on the results, both kernels resulted in identical results at all three ve
 
 ## Screenshot of Program Output w/ Correctness Check
 
-![Program Output Screenshot](images/Screenshot.png)
+![Program Output Screenshot](images/screenshot.png)
 
 ## Short Video Walkthrough
 
