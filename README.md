@@ -33,7 +33,7 @@ Based on the results, both kernels resulted in identical results at all three ve
 
 ## Short Video Walkthrough
 
-**Link to Video Walkthrough:** [ShortVideo]()
+**Link to Video Walkthrough:** [ShortVideo](https://drive.google.com/file/d/1nlbjL9PIoqMJqGcNmtICpkb41wJkV3gx/view?usp=sharing)
 
 ## Group Member
 
