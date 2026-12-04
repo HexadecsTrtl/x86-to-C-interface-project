@@ -56,7 +56,7 @@ void run_kernel(int exponent) {
 	double total_time_c = 0.0;
 	double total_time_asm = 0.0;
 
-	// Run dot product kernels 20 times & calculate average time
+	// Run dot product kernels 20 times & accumulates total time
 	for (int run = 0; run < RUNS; run++) {
 		// C Kernel
 		double t0 = now_ms();
