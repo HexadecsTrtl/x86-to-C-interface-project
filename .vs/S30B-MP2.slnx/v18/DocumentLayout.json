@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Asus\\Documents\\Computer Science ST\\LBYARCH\\S30B-MP2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EB26789C-B91A-459E-A49F-1D5B2A786916}|S30B-MP2\\S30B-MP2.vcxproj|C:\\Users\\Asus\\Documents\\Computer Science ST\\LBYARCH\\S30B-MP2\\S30B-MP2\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{EB26789C-B91A-459E-A49F-1D5B2A786916}|S30B-MP2\\S30B-MP2.vcxproj|solutionrelative:S30B-MP2\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EB26789C-B91A-459E-A49F-1D5B2A786916}|S30B-MP2\\S30B-MP2.vcxproj|C:\\Users\\Asus\\Documents\\Computer Science ST\\LBYARCH\\S30B-MP2\\S30B-MP2\\asm_dot_product.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{EB26789C-B91A-459E-A49F-1D5B2A786916}|S30B-MP2\\S30B-MP2.vcxproj|solutionrelative:S30B-MP2\\asm_dot_product.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB26789C-B91A-459E-A49F-1D5B2A786916}|S30B-MP2\\S30B-MP2.vcxproj|C:\\Users\\Asus\\Documents\\Computer Science ST\\LBYARCH\\S30B-MP2\\S30B-MP2\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EB26789C-B91A-459E-A49F-1D5B2A786916}|S30B-MP2\\S30B-MP2.vcxproj|solutionrelative:S30B-MP2\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,32 +18,33 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "main.c",
               "DocumentMoniker": "C:\\Users\\Asus\\Documents\\Computer Science ST\\LBYARCH\\S30B-MP2\\S30B-MP2\\main.c",
               "RelativeDocumentMoniker": "S30B-MP2\\main.c",
               "ToolTip": "C:\\Users\\Asus\\Documents\\Computer Science ST\\LBYARCH\\S30B-MP2\\S30B-MP2\\main.c",
               "RelativeToolTip": "S30B-MP2\\main.c",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAAGUAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2026-12-01T06:27:35.263Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "asm_dot_product.asm",
               "DocumentMoniker": "C:\\Users\\Asus\\Documents\\Computer Science ST\\LBYARCH\\S30B-MP2\\S30B-MP2\\asm_dot_product.asm",
               "RelativeDocumentMoniker": "S30B-MP2\\asm_dot_product.asm",
               "ToolTip": "C:\\Users\\Asus\\Documents\\Computer Science ST\\LBYARCH\\S30B-MP2\\S30B-MP2\\asm_dot_product.asm",
               "RelativeToolTip": "S30B-MP2\\asm_dot_product.asm",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-01T08:28:30.119Z"
+              "WhenOpened": "2026-12-01T08:28:30.119Z",
+              "EditorCaption": ""
             }
           ]
         }
